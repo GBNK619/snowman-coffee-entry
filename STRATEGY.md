@@ -49,3 +49,5 @@ omitted on purpose.
   toward the counter, reinforcing the line's direction.
 - The cup must read as hot coffee, not soup: red cup, dark surface, handle,
   saucer, and three steam curls on the counter top.
+
+Validated locally: rendered twice byte-identical, 1024x1024 PNG, 60322 bytes.
